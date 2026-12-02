@@ -1,24 +1,24 @@
 {
-  "ts": "2026-12-01T10:57:30+00:00",
+  "ts": "2026-12-02T17:28:22+00:00",
   "strategy": "gold",
   "account_id": "323733202891256094",
   "environment": "demo",
-  "balance": 101494.08,
-  "available": 100806.82,
-  "margin_used": 688.5699999999924,
-  "profit_loss": -1.31,
-  "deposit": 101495.39,
+  "balance": 101523.34,
+  "available": 100835.77,
+  "margin_used": 689.4400000000023,
+  "profit_loss": -1.87,
+  "deposit": 101525.21,
   "currency": "USD",
   "market_open": true,
   "market_reason": "FX execution window open",
   "executed_this_run": true,
   "positions": [
     {
-      "deal_id": "00000000-77de-5a06-047e-21a20055311e",
+      "deal_id": "00000000-7869-ebc5-047e-21a20055311e",
       "epic": "GOLD",
       "direction": "SELL",
-      "size": 3.74,
-      "open_level": 3652.94,
+      "size": 3.75,
+      "open_level": 3644.69,
       "profit_loss": 0.0
     }
   ]
