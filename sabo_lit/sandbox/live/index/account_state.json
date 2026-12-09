@@ -1,16 +1,25 @@
 {
-  "ts": "2026-12-08T07:45:31+00:00",
+  "ts": "2026-12-09T06:48:39+00:00",
   "strategy": "index",
   "account_id": "323735182871179550",
   "environment": "demo",
-  "balance": 97383.09,
-  "available": 97383.09,
-  "margin_used": 0.0,
-  "profit_loss": 0.0,
+  "balance": 97381.48,
+  "available": 96860.54,
+  "margin_used": 522.5500000000029,
+  "profit_loss": -1.61,
   "deposit": 97383.09,
   "currency": "USD",
   "market_open": true,
   "market_reason": "FX execution window open",
   "executed_this_run": true,
-  "positions": []
+  "positions": [
+    {
+      "deal_id": "00000000-799e-b869-047e-236f0055311e",
+      "epic": "DE40",
+      "direction": "BUY",
+      "size": 0.37,
+      "open_level": 25842.7,
+      "profit_loss": 0.0
+    }
+  ]
 }
