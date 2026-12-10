@@ -354,3 +354,4 @@
 {"ts": "2026-11-04T21:00:03.507", "reference": "143531172925094", "epic": "US500", "type": "CORPORATE_ACTION", "note": "Dividend", "profit": 0.01, "win": true, "currency": "USD"}
 {"ts": "2026-11-05T14:57:43.008", "reference": "143598973847099", "epic": "US500", "type": "TRADE_COMMISSION_GSL", "note": "GSL fee", "profit": -2.2, "win": false, "currency": "USD"}
 {"ts": "2026-11-05T14:57:42.992", "reference": "143598972798521", "epic": "US500", "type": "TRADE", "note": "Trade closed", "profit": -192.28, "win": false, "currency": "USD"}
+{"ts": "2026-12-10T10:27:35.703", "reference": "146752872360058", "epic": "DE40", "type": "TRADE", "note": "Trade closed", "profit": -7.6, "win": false, "currency": "USD"}

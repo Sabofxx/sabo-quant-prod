@@ -217,3 +217,4 @@
 {"ts": "2026-11-04T02:23:39+00:00", "epic": "US100", "direction": "BUY", "expected_price": 27671.1, "fill_price": 27668.4, "slippage_pips": 2.7, "size": 0.39}
 {"ts": "2026-11-05T02:31:22+00:00", "epic": "US500", "direction": "BUY", "expected_price": 7688.6, "fill_price": 7688.6, "slippage_pips": 0.0, "size": 1.43}
 {"ts": "2026-12-09T06:48:33+00:00", "epic": "DE40", "direction": "BUY", "expected_price": 25839.7, "fill_price": 25842.7, "slippage_pips": 3.0, "size": 0.37}
+{"ts": "2026-12-10T10:27:38+00:00", "epic": "DE40", "direction": "BUY", "expected_price": 25824.699999999997, "fill_price": 25825.1, "slippage_pips": 0.4, "size": 0.37}
