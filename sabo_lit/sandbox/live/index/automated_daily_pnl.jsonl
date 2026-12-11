@@ -157,3 +157,4 @@
 {"ts": "2026-12-08T07:45:31+00:00", "date": "2026-12-08", "tag": "post", "strategy": "index", "account_id": "323735182871179550", "balance": 97383.09, "available": 97383.09, "deposit": 97383.09, "profit_loss": 0.0, "currency": "USD"}
 {"ts": "2026-12-09T06:48:38+00:00", "date": "2026-12-09", "tag": "post", "strategy": "index", "account_id": "323735182871179550", "balance": 97381.48, "available": 96860.54, "deposit": 97383.09, "profit_loss": -1.61, "currency": "USD"}
 {"ts": "2026-12-10T10:27:41+00:00", "date": "2026-12-10", "tag": "post", "strategy": "index", "account_id": "323735182871179550", "balance": 97372.27, "available": 96851.03, "deposit": 97373.6, "profit_loss": -1.33, "currency": "USD"}
+{"ts": "2026-12-11T11:36:21+00:00", "date": "2026-12-11", "tag": "post", "strategy": "index", "account_id": "323735182871179550", "balance": 97211.76, "available": 97211.76, "deposit": 97211.76, "profit_loss": 0.0, "currency": "USD"}
