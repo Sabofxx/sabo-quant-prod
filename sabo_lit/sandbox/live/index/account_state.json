@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-19T01:22:12+00:00",
+  "ts": "2026-12-20T01:03:44+00:00",
   "strategy": "index",
   "account_id": "323735182871179550",
   "environment": "demo",
@@ -10,7 +10,7 @@
   "deposit": 97211.76,
   "currency": "USD",
   "market_open": false,
-  "market_reason": "Saturday FX market closed",
+  "market_reason": "Sunday pre-open FX market closed",
   "executed_this_run": false,
   "positions": []
 }
