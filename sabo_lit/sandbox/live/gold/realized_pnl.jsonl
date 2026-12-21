@@ -136,3 +136,4 @@
 {"ts": "2026-12-16T09:52:10.424", "reference": "147294225868638", "epic": "GOLD", "type": "TRADE", "note": "Trade closed", "profit": 111.26, "win": true, "currency": "USD"}
 {"ts": "2026-12-17T02:29:49.299", "reference": "147356992649541", "epic": "GOLD", "type": "TRADE", "note": "Trade closed", "profit": -61.42, "win": false, "currency": "USD"}
 {"ts": "2026-12-18T01:30:34.419", "reference": "147443861938837", "epic": "GOLD", "type": "TRADE", "note": "Trade closed", "profit": -84.1, "win": false, "currency": "USD"}
+{"ts": "2026-12-21T01:17:58.886", "reference": "147714860078637", "epic": "GOLD", "type": "TRADE", "note": "Trade closed", "profit": 114.72, "win": true, "currency": "USD"}
