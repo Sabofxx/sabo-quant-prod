@@ -132,3 +132,4 @@
 {"ts": "2026-12-17T02:29:52+00:00", "epic": "GOLD", "direction": "SELL", "expected_price": 3681.28, "fill_price": 3681.04, "slippage_pips": 2.4, "size": 3.34}
 {"ts": "2026-12-18T01:30:37+00:00", "epic": "GOLD", "direction": "SELL", "expected_price": 3706.155, "fill_price": 3705.65, "slippage_pips": 5.05, "size": 3.31}
 {"ts": "2026-12-21T01:18:01+00:00", "epic": "GOLD", "direction": "SELL", "expected_price": 3670.655, "fill_price": 3670.36, "slippage_pips": 2.95, "size": 3.35}
+{"ts": "2026-12-22T03:21:20+00:00", "epic": "GOLD", "direction": "SELL", "expected_price": 3622.18, "fill_price": 3621.92, "slippage_pips": 2.6, "size": 3.39}
