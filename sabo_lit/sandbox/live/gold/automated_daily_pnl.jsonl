@@ -187,3 +187,4 @@
 {"ts": "2026-12-23T02:27:56+00:00", "date": "2026-12-23", "tag": "post", "strategy": "gold", "account_id": "323733202891256094", "balance": 101445.45, "available": 100826.71, "deposit": 101447.15, "profit_loss": -1.7, "currency": "USD"}
 {"ts": "2026-12-24T02:41:51+00:00", "date": "2026-12-24", "tag": "post", "strategy": "gold", "account_id": "323733202891256094", "balance": 101386.0, "available": 101386.0, "deposit": 101386.0, "profit_loss": 0.0, "currency": "USD"}
 {"ts": "2026-12-25T02:37:48+00:00", "date": "2026-12-25", "tag": "post", "strategy": "gold", "account_id": "323733202891256094", "balance": 101343.69, "available": 100723.51, "deposit": 101386.98, "profit_loss": -43.29, "currency": "USD"}
+{"ts": "2026-12-26T02:22:09+00:00", "date": "2026-12-26", "tag": "post", "strategy": "gold", "account_id": "323733202891256094", "balance": 101344.67, "available": 100724.49, "deposit": 101387.96, "profit_loss": -43.29, "currency": "USD"}
