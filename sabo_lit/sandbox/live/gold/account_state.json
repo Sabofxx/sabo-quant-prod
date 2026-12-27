@@ -1,16 +1,16 @@
 {
-  "ts": "2026-12-26T02:22:10+00:00",
+  "ts": "2026-12-27T01:35:40+00:00",
   "strategy": "gold",
   "account_id": "323733202891256094",
   "environment": "demo",
-  "balance": 101344.67,
-  "available": 100724.49,
+  "balance": 101345.65,
+  "available": 100725.47,
   "margin_used": 663.4700000000012,
   "profit_loss": -43.29,
-  "deposit": 101387.96,
+  "deposit": 101388.94,
   "currency": "USD",
   "market_open": false,
-  "market_reason": "Saturday FX market closed",
+  "market_reason": "Sunday pre-open FX market closed",
   "executed_this_run": false,
   "positions": [
     {
