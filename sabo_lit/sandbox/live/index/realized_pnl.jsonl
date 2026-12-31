@@ -359,3 +359,4 @@
 {"ts": "2026-12-10T20:50:12.432", "reference": "146792043944539", "epic": "DE40", "type": "TRADE", "note": "Trade closed", "profit": -159.78, "win": false, "currency": "USD"}
 {"ts": "2026-12-29T04:14:56.754", "reference": "148450769551512", "epic": "DE40", "type": "TRADE", "note": "Trade closed", "profit": 32.98, "win": true, "currency": "USD"}
 {"ts": "2026-12-30T02:45:09.136", "reference": "148535717864957", "epic": "DE40", "type": "TRADE", "note": "Trade closed", "profit": 29.84, "win": true, "currency": "USD"}
+{"ts": "2026-12-31T02:48:26.683", "reference": "148626521393569", "epic": "DE40", "type": "TRADE", "note": "Trade closed", "profit": 0.17, "win": true, "currency": "USD"}
