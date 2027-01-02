@@ -1,16 +1,16 @@
 {
-  "ts": "2027-01-01T02:47:21+00:00",
+  "ts": "2027-01-02T02:43:45+00:00",
   "strategy": "index",
   "account_id": "323735182871179550",
   "environment": "demo",
-  "balance": 97197.01,
-  "available": 96638.67,
+  "balance": 97194.93,
+  "available": 96636.59,
   "margin_used": 627.6600000000035,
   "profit_loss": -69.32,
-  "deposit": 97266.33,
+  "deposit": 97264.25,
   "currency": "USD",
   "market_open": false,
-  "market_reason": "no instrument TRADEABLE (status={'US500': 'CLOSED', 'US100': 'CLOSED', 'DE40': 'CLOSED'})",
+  "market_reason": "Saturday FX market closed",
   "executed_this_run": false,
   "positions": [
     {
