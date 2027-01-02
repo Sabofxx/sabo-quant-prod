@@ -1,16 +1,16 @@
 {
-  "ts": "2027-01-01T02:46:36+00:00",
+  "ts": "2027-01-02T02:43:08+00:00",
   "strategy": "gold",
   "account_id": "323733202891256094",
   "environment": "demo",
-  "balance": 101539.08,
-  "available": 100914.51,
-  "margin_used": 722.0100000000093,
+  "balance": 101540.15,
+  "available": 100915.58,
+  "margin_used": 722.0099999999948,
   "profit_loss": -97.44,
-  "deposit": 101636.52,
+  "deposit": 101637.59,
   "currency": "USD",
   "market_open": false,
-  "market_reason": "no instrument TRADEABLE (status={'XAUUSD': 'CLOSED'})",
+  "market_reason": "Saturday FX market closed",
   "executed_this_run": false,
   "positions": [
     {
